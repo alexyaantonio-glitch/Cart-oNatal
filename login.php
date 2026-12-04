@@ -53,7 +53,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             
             <button type="submit">Entrar</button> 
         </form> 
-        <p><a href="cadastrar.php">Criar uma conta</a></p> 
+        <p><a href="cadastro.php">Criar uma conta</a></p> 
     </main> 
 </body> 
 </html>

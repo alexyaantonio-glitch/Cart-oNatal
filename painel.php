@@ -83,7 +83,7 @@ if (!isset($_SESSION["usuario_id"])) {
             </p>
             <div class="decoracao-neve">❄️ ❄️ ❄️ ❄️ ❄️</div>
             
-            <!-- Imagem adicionada no final do cartão -->
+            <!-- Imagem no final do cartão -->
             <img src="img/guirlanda.jpg" alt="Meia de Natal" class="imagem-natal">
         </section>
 
